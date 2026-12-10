@@ -54,7 +54,7 @@ manifest). Base-template facts verified against
 | T1 | Template package name | `package/package.json` → `name` | Exactly the agreed template package id | `de.medizininformatikinitiative.template` |
 | T2 | Package type | `package/package.json` → `type` | Exactly `fhir.template` | `fhir.template` |
 | T3 | Version scheme is **SemVer** | `package/package.json` → `version` | `^\d+\.\d+\.\d+$` — template repos release with SemVer/Release Please, never CalVer | e.g. `0.1.0` |
-| T4 | Base template pinned to a fixed version | `package/package.json` → `dependencies` | `"fhir2.base.template": "0.1.0"` — a fixed version, **never** `#current` | `0.1.0` |
+| T4 | Base template pinned to a fixed version | `package/package.json` → `dependencies` | `"fhir2.base.template": "1.1.1"` — a fixed version, **never** `#current` | `1.1.1` |
 | T5 | No floating version labels anywhere | whole repo (manifests, `ig.ini`, CI) | No `current`, `latest`, or `dev` as a version label | — |
 
 > **Why templates and modules diverge (M6/M7 vs. T3/T4):** the template repos

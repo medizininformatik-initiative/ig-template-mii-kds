@@ -23,7 +23,6 @@ const js = read("content/assets/js/font-size-control.js");
 const css = read("content/assets/css/template-base.css");
 const header = read("includes/fragment-header.html");
 const language = read("includes/fragment-language.html");
-const catalogDe = read("translations/stringsBase-de.po");
 
 test("the three font-size pieces exist and carry the removal note", () => {
   for (const [name, text] of [["js", js], ["css", css], ["header", header]]) {
@@ -100,6 +99,4 @@ test("Language label: catalog lookup with fallback; German unit intact", () => {
     "the override reads the catalog and falls back to the English literal");
   assert.ok(!/>Language:</.test(language),
     "the base's hardcoded literal must not survive in the override");
-  assert.match(catalogDe, /msgid "Language"\nmsgstr "Sprache"/,
-    "the vendored German catalog translates the unit");
 });

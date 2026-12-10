@@ -19,7 +19,7 @@ the issue tracker ([#25](../../../issues/25), [#26](../../../issues/26),
 
 ## 1. Inheritance rules (how this template extends the base)
 
-The template derives from `fhir2.base.template` (pinned `0.1.0`) — the
+The template derives from `fhir2.base.template` (pinned `1.1.1`) — the
 language-aware base both MII reference repos use. The rules:
 
 - **Override only the base's extension points.** What the template ships on top
@@ -53,9 +53,8 @@ language-aware base both MII reference repos use. The rules:
   `content/assets/css/template-base.css`, the brand-independent rule
   blocks, always linked; then exactly ONE palette file —
   `content/assets/css/num-diz.css` by default, `content/assets/css/mii.css`
-  only when the brand switch selects MII — §10), the logo/favicon assets, the vendored German
-  UI catalogs in `translations/`, and four JS assets:
-  `content/assets/js/lang-redirects.js`, `font-size-control.js` and
+  only when the brand switch selects MII — §10), the logo/favicon assets, and three JS assets:
+  `font-size-control.js` and
   `back-to-top.js` (both §8), and the vendored
   `bootstrap-accessibility.min.js` (pinned byte-exact, §8) — plus, since
   2026-09-08, ONE template-contributed page: `content/validate.html` with
@@ -66,24 +65,18 @@ language-aware base both MII reference repos use. The rules:
   overridden fragments root-aware: `fragment-footer.html` prefixes the
   root-relative `qa.html` with `../` only from a language folder, and
   `fragment-language.html` renders no switcher on a root page.
-  > **The same-path replacements are on borrowed time.**
-  > `content/assets/js/lang-redirects.js`, `content/assets/ico/favicon.png`,
-  > `content/searchform.html` and `layouts/layout-profile-history.html`
-  > win only because a child template's file at the same path beats the base's.
-  > That makes them invisible drift: a base change to any of them is silently
-  > discarded. The favicon is intentional and permanent (it is branding);
-  > `lang-redirects.js` carries the fix for a defect in the pinned base's
-  > landing-page redirect and has a deletion condition attached — the reason is
-  > written out in the file itself, the follow-up in
-  > [issue #122](../../../issues/122). `searchform.html` and
-  > `layout-profile-history.html` are 0.1.0 copies fixing HTML that IG
-  > Publisher 3.0+ reports (an unclosed `<img>` and seven stray `</div>`; a
-  > second, unclosed `<h2 id="root">`). HL7/ig-template-base2 has fixed both
-  > on `main` but not released them; each file names the upstream fix and is
-  > deleted once the pinned base contains it ([#33](../../../issues/33)).
+  > **Same-path replacements are invisible drift.** A child template's file at
+  > the same path beats the base's, so a base change to it is silently
+  > discarded. The favicon (`content/assets/ico/favicon.png`) is intentional and
+  > permanent (it is branding). The base 1.1.1 bump removed the other three
+  > replacements, because the base now fixes their defects itself:
+  > `content/assets/js/lang-redirects.js` (landing-page redirect,
+  > [issue #122](../../../issues/122)), `content/searchform.html` (unclosed
+  > `<img>`, seven stray `</div>`) and `layouts/layout-profile-history.html`
+  > (second, unclosed `<h2 id="root">`, [#33](../../../issues/33)).
 - **Never ship `config.json`, `liquid/`, `scripts/` or a
-  `translations/stringsBase.json`, and no `layouts/` beyond the one recorded
-  fix above.** The IG Publisher layers a child template over its base file by
+  `translations/stringsBase.json`, and no `layouts/` beyond the recorded fix
+  above (`layout-examplescenario.html`).** The IG Publisher layers a child template over its base file by
   file: a file at the same path replaces the base's
   (`TemplateManager.installTemplate` → `NpmPackage.unPackWithAppend`). For
   `config.json` and `stringsBase.json` that one file is the whole base
@@ -302,12 +295,10 @@ recorded limitation, §7.)
   Meta module", "the governance bodies of the core-dataset process", "the
   overarching data protection concept". Do not write MII as the acting
   institution of a present-tense sentence.
-- The template vendors the base's own `stringsBase-de.po` /
-  `stringsArtifacts-de.po` into `translations/` for the rest of the base
-  chrome. Vendored catalogs may differ from upstream in `msgstr` values only.
-  Delete both once the pinned base ships `de` itself
-  ([translations/README.md](../translations/README.md),
-  [add-translation.md](recipes/add-translation.md)).
+- The rest of the base chrome comes from the base's own German catalogs
+  (`fhir2.base.template` ships `de` since 1.0.0). The template vendors none: a
+  vendored catalog with the base's file name would hide the base's newer one
+  ([add-translation.md](recipes/add-translation.md)).
 - Page titles (breadcrumbs, TOC, section captions) translate through the
   IG-resource catalog `input/translations/de/ImplementationGuide-<id>.po` —
   every page needs an `ImplementationGuide.definition.page.title` entry there,
