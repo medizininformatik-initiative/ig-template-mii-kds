@@ -65,7 +65,7 @@ Contributions made with an AI coding agent say so; the human stays accountable.
 
 - This repo releases with **SemVer** (Release Please on `main`). The KDS
   *modules* use CalVer and the MII release process — never mix the two.
-- Keep the base-template pin **fixed** (`fhir2.base.template: 0.1.0`). Do not
+- Keep the base-template pin **fixed** (`fhir2.base.template: 1.1.1`). Do not
   "correct" it to `#current` — the pin is deliberate (reproducibility);
   updates arrive as reviewable dependency-bump PRs.
 - Never use `current`/`latest`/`dev` as a version label in anything built.

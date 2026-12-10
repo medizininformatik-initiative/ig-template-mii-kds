@@ -15,7 +15,7 @@ translation:
 | --- | --- |
 | Narrative pages | [`input/translations/de/pagecontent/`]({{site.data.repo.url}}/tree/{{site.data.repo.branch}}/input/translations/de/pagecontent) — one file per source page, same file name |
 | Navigation menu | [`input/translations/de/includes/menu.xml`]({{site.data.repo.url}}/blob/{{site.data.repo.branch}}/input/translations/de/includes/menu.xml) |
-| The template's own UI strings (footer, table headers, buttons) | [`translations/stringsBase-de.po`]({{site.data.repo.url}}/blob/{{site.data.repo.branch}}/translations/stringsBase-de.po) and [`stringsArtifacts-de.po`]({{site.data.repo.url}}/blob/{{site.data.repo.branch}}/translations/stringsArtifacts-de.po) — the base template's German catalogs, vendored here because the pinned base release ships none |
+| The template's own UI strings (footer, table headers, buttons) | [`stringsBase-de.po`](https://github.com/HL7/ig-template-base2/blob/main/translations/stringsBase-de.po) and [`stringsArtifacts-de.po`](https://github.com/HL7/ig-template-base2/blob/main/translations/stringsArtifacts-de.po) — the German catalogs of the base template `fhir2.base.template` |
 
 A page that has no German counterpart is rendered in English on `/de/`, with a
 notice at the top of the page saying so.

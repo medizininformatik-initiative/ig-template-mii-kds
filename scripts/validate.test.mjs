@@ -238,7 +238,7 @@ test("page: no external assets - the only script is the template's own, the only
 test("footer: the validate link in both language branches (folder-relative), the QA link root-aware; language switcher off on root pages", () => {
   assert.ok(footer.includes("{% assign lbl_validate = 'Instanz validieren' %}"));
   assert.ok(footer.includes("{% assign lbl_validate = 'Validate an instance' %}"));
-  assert.match(footer, /href="\{\{ rootpath \}\}qa\.html">\{\{ lbl_qa \}\}<\/a> \|\s*<a style="color: var\(--footer-hyperlink-text-color\)" href="\{\{site\.data\.info\.assets\}\}validate\.html">\{\{ lbl_validate \}\}<\/a>/,
+  assert.match(footer, /href="\{\{ rootpath \}\}qa\.html">\{\{ lbl_qa \}\}<\/a> \|\s*<a style="color: var\(--footer-hyperlink-text-color\)" href="\{\{site\.data\.info\.assets \| escape\}\}validate\.html">\{\{ lbl_validate \}\}<\/a>/,
     "TOC | QA | Validate order, shared style attribute, folder-relative like the TOC link (lands on the same-language copy)");
   assert.ok(footer.includes("{% assign rootpath = '../' %}{% if page.dir == '/' %}{% assign rootpath = '' %}{% endif %}"));
   assert.ok(!footer.includes('href="../qa.html"'), "no hard-coded ../ left (it escapes the site from a root page)");

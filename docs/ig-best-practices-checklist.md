@@ -33,10 +33,10 @@ applicable to a template.
 | Check | State | Evidence |
 |---|---|---|
 | Derives from an official HL7 base template rather than forking it | ✅ | `package/package.json` declares `fhir2.base.template` as its base |
-| Overrides only the designed extension points | ⚠️ | Two of the shipped files fill the base's empty placeholders (`fragment-header.html`, `fragment-css.html`). The others do not: `fragment-footer.html` replaces a fragment that carries base content, `template-page-md.html` and `template-page.html` replace the two page layouts to fix the translation notice (styleguide §1), `content/assets/js/lang-redirects.js` and `content/assets/ico/favicon.png` replace base files at the same path, and `includes/structure-tabs.html` is an added include with no base counterpart, and `content/validate.html` (+ `assets/js/validate.js`) is an added page with no base counterpart. Each is listed with its reason in [`docs/styleguide.md`](styleguide.md) §1. The deviation that matters is the same-path replacement: a base change to those two files is silently discarded |
+| Overrides only the designed extension points | ⚠️ | Two of the shipped files fill the base's empty placeholders (`fragment-header.html`, `fragment-css.html`). The others do not: `fragment-footer.html` replaces a fragment that carries base content, `template-page-md.html` and `template-page.html` replace the two page layouts to fix the translation notice (styleguide §1), `content/assets/ico/favicon.png` replaces the base file at the same path, and `includes/structure-tabs.html` is an added include with no base counterpart, and `content/validate.html` (+ `assets/js/validate.js`) is an added page with no base counterpart. Each is listed with its reason in [`docs/styleguide.md`](styleguide.md) §1. The deviation that matters is the same-path replacement: a base change to those two files is silently discarded |
 | Does **not** ship `config.json` (which replaces, not merges) | ✅ | [`docs/styleguide.md`](styleguide.md) §1 |
 | Branding is done through the base's CSS **variables**, not rule overrides | ⚠️ | Every *colour* is a base variable and no base colour rule is re-declared — [`docs/styleguide.md`](styleguide.md) §1–§2. But `mii.css` is not variables-only: it ships four rule blocks (highlight boxes, narrative tables, content images, structure-tabs), listed in [`docs/styleguide.md`](styleguide.md) §5a. Three add new classes; the content-image block deliberately overrides the base's `p > img` float |
-| The base version is pinned (reproducible builds) | ✅ | `0.1.0`, never `#current`; drift is surfaced by `dependency-check.yml` |
+| The base version is pinned (reproducible builds) | ✅ | `1.1.1`, never `#current`; drift is surfaced by `dependency-check.yml` |
 | The template is exercised by a real build before release | ✅ | The bundled preview IG builds on every push (`ig-preview.yml`) |
 | Validated against a real module | ✅ | `kerndatensatz-basis` (`main`, `2026.0.1`, 63 generated conformance resources) was built with its `ig.ini` pointing at this template, vendored: SUSHI compiled it with 0 errors and 0 warnings. The full IG-Publisher render is covered by the preview build in CI |
 
@@ -47,9 +47,9 @@ applicable to a template.
 | Multi-language is set up the supported way | ✅ | `i18n-default-lang: en`, `i18n-lang: [de]` — the same model as `kerndatensatz-basis` ([`docs/recipes/add-translation.md`](recipes/add-translation.md)) |
 | Uses the language-aware base and the supported translation mechanism | ✅ | `fhir2.base.template` is the *translated* base; translations follow the HL7 reference layout |
 | Header/footer overrides are language-aware, not hard-coded to one language | ✅ | [`docs/styleguide.md`](styleguide.md) §4 (logo variants) and §6 (footer labels and link targets) |
-| The base UI strings resolve in every offered language | ✅ | German catalogs vendored, because the pinned base ships none — [`translations/README.md`](../translations/README.md) |
+| The base UI strings resolve in every offered language | ✅ | German catalogs come from the pinned base (`fhir2.base.template` 1.1.1 ships `de`) — [add-translation.md](recipes/add-translation.md) |
 | The menu can be translated | ✅ | Per-language `input/translations/<lang>/includes/menu.xml`; the untranslatable `menu:` property is deliberately not used |
-| Language switching works in the rendered output | ✅ | `/de/` and `/en/` both render with the correct menu, footer and content; the landing-page redirect is overridden in `content/assets/js/lang-redirects.js` (the reason is in that file) |
+| Language switching works in the rendered output | ✅ | `/de/` and `/en/` both render with the correct menu, footer and content; the landing-page redirect comes from the base (`lang-redirects.js`, fixed in base 1.0.0) |
 
 ## 3. Presentation quality (S1 §Pages/Writing/Images, S4)
 
@@ -92,7 +92,7 @@ what a module keeps is the module author's call:
 
 ## Where this project deliberately differs
 
-- **The base template is pinned to `0.1.0`, while the MII reference repos float
+- **The base template is pinned to `1.1.1`, while the MII reference repos float
   `#current`** — for reproducibility; see [`docs/concepts.md`](concepts.md) §2.
 - **The template is not listed in `FHIR/ig-registry`** — a deferred decision; see
   [`docs/org-move.md`](org-move.md).
