@@ -36,7 +36,7 @@ repository's `dev` branch into its own `ig-template/` folder and points
 
 This template is **derived from** the HL7 base template
 [`fhir2.base.template`](https://github.com/HL7/ig-template-base2) (pinned to
-version `0.1.0`). It declares that base as a dependency and ships **only the few
+version `1.1.1`). It declares that base as a dependency and ships **only the few
 files that differ** — the header, footer and CSS fragments, plus the MII logo.
 Everything else (page layouts, Liquid partials, build scripts, translations) is
 inherited from the base.
@@ -46,7 +46,7 @@ inherited from the base.
 > would re-introduce drift and lose upstream fixes. The small override surface is
 > the entire point — see [styleguide.md](styleguide.md) for the exact files.
 
-> **Why pin the base to `0.1.0` instead of the moving `#current`:** reproducibility.
+> **Why pin the base to a fixed release (`1.1.1`) instead of the moving `#current`:** reproducibility.
 > A build in 2029 must produce the same output as today. The
 > [dependency checker](maintenance.md) watches for a newer base and proposes the
 > bump in the continuously-updated dependencies tracking issue, so pinning does

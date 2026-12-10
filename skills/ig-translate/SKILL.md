@@ -87,9 +87,10 @@ renders; the pointer here is the whole of this repo's copy.
 What stays **here**, because it is template-owner-specific rather than generic
 toolchain behavior:
 
-- **Verification pins.** The catalog table's findings hold on this repo's own
-  toolchain pin (IG Publisher 2.2.11 + `fhir2.base.template` 0.1.0). Whenever
-  this repo bumps either pin, re-verify the catalog table against this repo's
+- **Verification pins.** The catalog table's findings were verified on IG
+  Publisher 2.2.11 + `fhir2.base.template` 0.1.0; this repo now pins IG
+  Publisher 3.0.11 + `fhir2.base.template` 1.1.1. Whenever this repo bumps
+  either pin, re-verify the catalog table against this repo's
   preview and report any drift **to the catalog skill** — do not re-grow a
   local copy of the table.
 - **This repo's language policy** (English default, German additional — see
@@ -126,15 +127,12 @@ parameters:
    so those lookups render blank on `/de/`. It hard-codes an
    `include.lang`-branched label set instead. Read `docs/styleguide.md` §5 and §6
    before changing it, and keep every branch complete when adding a language.
-2. **Vendored German UI strings.** The pinned base
-   `fhir2.base.template#0.1.0` ships `.po` catalogs for
-   `ar`/`es`/`fr`/`nl`/`pt`/`ru` — **not** `de` (German was added upstream
-   after `0.1.0` was cut). This template therefore vendors the base's own
-   `translations/stringsBase-de.po` and `stringsArtifacts-de.po`; `.po` files
-   layer additively, so a new filename supplements the base rather than
-   replacing it. After a base bump, verify the German strings still render in
-   the preview — and delete the vendored copies once the pinned base ships `de`
-   itself.
+2. **German UI strings come from the base.** The pinned base
+   `fhir2.base.template#1.1.1` ships its own `de` catalogs. Up to base 0.1.0,
+   which had none, this template vendored them in `translations/`; a vendored
+   copy with the base's file name would now hide the base's newer catalog, so
+   there is none. After a base bump, verify the German strings still render in
+   the preview.
 3. **Do not "translate" FHIR identifiers.** `name`, `id`, codes, and
    canonical URLs stay as they are, in every language.
 4. **Additive only.** Translations are supplements; the English source page is

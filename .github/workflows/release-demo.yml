@@ -98,10 +98,10 @@ concurrency:
 # The names are also read VERBATIM by scripts/check-updates.mjs
 # (parseWorkflowEnvPin), so the scheduled dependency monitor stays in sync.
 env:
-  PUBLISHER_VERSION: "2.3.2"
+  PUBLISHER_VERSION: "3.0.11"
   # SHA-256 of publisher.jar for PUBLISHER_VERSION. ALWAYS bump this together
   # with PUBLISHER_VERSION — never one without the other.
-  PUBLISHER_SHA256: "07c576024df917cc1f879b6b5a64147cd0222d5b4129688e8f0ad9ccce58b1d5"
+  PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
   SUSHI_VERSION: "3.20.1"
   JEKYLL_VERSION: "4.4.1"
 
@@ -286,8 +286,14 @@ jobs:
           # publisher 2.3.1+ SSRF hardening can refuse plain-HTTP/private-
           # network -tx targets without it (basis idiom, kerndatensatz-basis
           # @190a3a18). Inert on the tx.fhir.org fallback path.
+          # -trust-template: IG Publisher 3.x refuses a local template that ships
+          # files other than the harmless kinds (here scripts/, .agents/, .js)
+          # unless it is trusted. This build uses the checkout itself as the
+          # template (ig.ini `template = #.`), so it trusts that folder - for
+          # this run and this checkout only.
           java -Xmx6g -jar publisher.jar -ig ig.ini -tx "${TX}" \
-            -fhir-settings "${GITHUB_WORKSPACE}/.github/fhir-settings.json"
+            -fhir-settings "${GITHUB_WORKSPACE}/.github/fhir-settings.json" \
+            -trust-template "${GITHUB_WORKSPACE}"
 
       - name: Enforce QA gate (errors must be 0) and verify the rendered version
         if: ${{ steps.tag.outputs.skip != 'true' }}
