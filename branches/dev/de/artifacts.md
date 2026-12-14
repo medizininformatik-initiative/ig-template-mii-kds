@@ -1,4 +1,4 @@
-# Artefaktübersicht - MII KDS IG Template — Preview v1.4.0
+# Artefaktübersicht - MII KDS IG Template — Preview v1.4.1
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **Artefaktübersicht**

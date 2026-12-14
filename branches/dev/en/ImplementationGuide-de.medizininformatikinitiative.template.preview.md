@@ -10,7 +10,7 @@
   "id" : "de.medizininformatikinitiative.template.preview",
   "language" : "en",
   "url" : "https://github.com/medizininformatik-initiative/ig-template-mii-kds/ImplementationGuide/de.medizininformatikinitiative.template.preview",
-  "version" : "1.4.0",
+  "version" : "1.4.1",
   "name" : "MIIKDSTemplatePreview",
   "title" : "MII KDS IG Template — Preview",
   "_title" : {
@@ -27,7 +27,7 @@
     }]
   },
   "status" : "draft",
-  "date" : "2026-12-14T12:43:50+00:00",
+  "date" : "2026-12-14T13:21:12+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

@@ -1,4 +1,4 @@
-# Translation information - MII KDS IG Template — Preview v1.4.0
+# Translation information - MII KDS IG Template — Preview v1.4.1
 
 * [**Table of Contents**](toc.md)
 * **Translation information**
