@@ -13,7 +13,7 @@ nicht um eine maschinelle Übersetzung:
 | --- | --- |
 | Narrative Seiten | [`input/translations/de/pagecontent/`]({{site.data.repo.url}}/tree/{{site.data.repo.branch}}/input/translations/de/pagecontent) — eine Datei je Quellseite, gleicher Dateiname |
 | Navigationsmenü | [`input/translations/de/includes/menu.xml`]({{site.data.repo.url}}/blob/{{site.data.repo.branch}}/input/translations/de/includes/menu.xml) |
-| UI-Texte der Vorlage (Fußzeile, Tabellenköpfe, Schaltflächen) | [`translations/stringsBase-de.po`]({{site.data.repo.url}}/blob/{{site.data.repo.branch}}/translations/stringsBase-de.po) und [`stringsArtifacts-de.po`]({{site.data.repo.url}}/blob/{{site.data.repo.branch}}/translations/stringsArtifacts-de.po) — die deutschen Kataloge der Basisvorlage, hier mitgeliefert, weil die gepinnte Basis-Version keine enthält |
+| UI-Texte der Vorlage (Fußzeile, Tabellenköpfe, Schaltflächen) | [`stringsBase-de.po`](https://github.com/HL7/ig-template-base2/blob/main/translations/stringsBase-de.po) und [`stringsArtifacts-de.po`](https://github.com/HL7/ig-template-base2/blob/main/translations/stringsArtifacts-de.po) — die deutschen Kataloge der Basisvorlage `fhir2.base.template` |
 
 Eine Seite ohne deutsche Entsprechung wird unter `/de/` auf Englisch dargestellt,
 mit einem entsprechenden Hinweis am Seitenanfang.

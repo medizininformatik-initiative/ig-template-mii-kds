@@ -38,16 +38,11 @@ The footer's `Links` / table-of-contents / QA labels, the copyright line,
 come from the **base template**, looked up as
 `site.data.stringsBase[<lang>][<key>]`.
 
-**If a language has no catalog, all of those labels render blank.** That is what
-happened to German: `fhir2.base.template` is pinned to `0.1.0`, which ships
-catalogs for `ar`/`es`/`fr`/`nl`/`pt`/`ru` — but not `de`.
-
-This template therefore vendors the base's own German catalogs:
-
-```text
-translations/stringsBase-de.po        # base UI strings, German
-translations/stringsArtifacts-de.po   # artifact-page strings, German
-```
+**If a language has no catalog, all of those labels render blank.** The pinned
+base (`fhir2.base.template` 1.1.1) ships catalogs for `ar`, `de`, `es`, `fr`,
+`lt`, `nl`, `pt`, `pt-BR`, `ru`, `sv` and `uz`, so German needs nothing from this
+template. (Up to base 0.1.0, which had no `de` catalog, this template vendored
+the base's German catalogs in `translations/`.)
 
 **To add another language** (say French), four steps — the first two are the
 ones without which nothing renders at all:
@@ -72,9 +67,9 @@ ones without which nothing renders at all:
 > file wholesale, so never ship that. The publisher compiles the `.po` files into
 > the language table at build time.
 
-**Upkeep:** delete the vendored copy once the pinned base ships that language
-itself — see [`../../translations/README.md`](../../translations/README.md). The
-dependency checker watches `fhir2.base.template` and proposes the bump.
+**Upkeep:** delete a vendored copy once the pinned base ships that language
+itself, so that the base's newer catalog applies. The dependency checker watches
+`fhir2.base.template` and proposes the bump.
 
 ### 2. The IG's own titles — page titles, breadcrumbs, the table of contents
 
