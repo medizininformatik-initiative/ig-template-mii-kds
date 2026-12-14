@@ -1,4 +1,4 @@
-# Preview Model - MII KDS IG Template — Preview v1.4.0
+# Preview Model - MII KDS IG Template — Preview v1.4.1
 
 ## Logisches Modell: Preview Model 
 
@@ -42,11 +42,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-preview-mode
   "resourceType" : "StructureDefinition",
   "id" : "preview-model",
   "url" : "https://github.com/medizininformatik-initiative/ig-template-mii-kds/StructureDefinition/preview-model",
-  "version" : "1.4.0",
+  "version" : "1.4.1",
   "name" : "PreviewModel",
   "title" : "Preview Model",
   "status" : "draft",
-  "date" : "2026-12-10T14:49:37+00:00",
+  "date" : "2026-12-14T16:33:57+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
