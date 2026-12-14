@@ -9,5 +9,5 @@
   "dependencies": {
     "fhir2.base.template": "1.1.1"
   },
-  "version": "1.4.1"
+  "version": "1.4.2"
 }
