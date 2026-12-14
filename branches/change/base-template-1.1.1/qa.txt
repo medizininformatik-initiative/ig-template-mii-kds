@@ -3,7 +3,7 @@ MIIKDSTemplatePreview : Validation Results
 
 err = 0, warn = 13, info = 6, broken links = 6
 IG Publisher Version: 3.0.11
-Generated Mon Dec 14 16:34:50 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.template.preview#1.4.1 (canonical = https://github.com/medizininformatik-initiative/ig-template-mii-kds)
+Generated Mon Dec 14 16:41:38 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.template.preview#1.4.1 (canonical = https://github.com/medizininformatik-initiative/ig-template-mii-kds)
  Build Errors : 6 / 5 / 0
  /home/runner/work/ig-template-mii-kds/ig-template-mii-kds/fsh-generated/resources/ImplementationGuide-de.medizininformatikinitiative.template.preview : 0 / 1 / 4
  /home/runner/work/ig-template-mii-kds/ig-template-mii-kds/fsh-generated/resources/StructureDefinition-preview-model : 0 / 5 / 2

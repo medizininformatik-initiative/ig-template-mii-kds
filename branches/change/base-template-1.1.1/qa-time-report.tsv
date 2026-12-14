@@ -1,11 +1,11 @@
 Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	translate	generate1	generate2	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
-/fsh-generated/resources/ImplementationGuide-de.medizininformatikinitiative.template.preview.json	2716	-	0	0	0	0	0	0	6	128	0	0	0	0	0	0	0	0	0	0	7	73	103	0	0	0	2	0	0
-fsh-generated/resources/StructureDefinition-preview-model.json	1332	2	0	3	1	0	0	0	0	280	0	0	0	0	0	0	0	0	0	0	1	15	520	0	0	0	1	1	0
-fsh-generated/resources/StructureDefinition-preview-patient.json	777	1	0	33	0	0	0	0	1	19	0	0	0	0	0	0	0	1	0	0	0	73	646	0	0	0	5	0	1
+/fsh-generated/resources/ImplementationGuide-de.medizininformatikinitiative.template.preview.json	2716	-	0	0	0	0	0	0	8	202	0	0	0	0	0	0	0	0	0	0	10	73	97	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-preview-model.json	1332	4	0	6	2	0	1	0	0	402	0	0	1	0	0	0	0	0	0	0	2	21	753	0	0	0	2	1	0
+fsh-generated/resources/StructureDefinition-preview-patient.json	777	1	0	48	1	0	0	0	0	37	0	0	0	0	0	1	0	1	0	0	0	108	875	0	0	0	8	0	1
 /input/includes/menu.xml	602	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
-/fsh-generated/includes/fsh-link-references.md	113	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/data/repo.json	103	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
-/input/pagecontent/translationinfo.md	2991	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0
+/fsh-generated/includes/fsh-link-references.md	113	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/data/repo.json	103	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/translationinfo.md	2991	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0
 /input/pagecontent/index.md	2279	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
-/temp/pages/_includes/artifacts.xml	216	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0
-/temp/pages/_includes/fragment-artifacts-table.html	4240	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	0	0	0	0	0	0	0
+/temp/pages/_includes/artifacts.xml	216	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	0	0	0	0	0	0	0
+/temp/pages/_includes/fragment-artifacts-table.html	4240	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0

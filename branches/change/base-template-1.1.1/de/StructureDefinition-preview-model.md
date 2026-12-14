@@ -46,7 +46,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-preview-mode
   "name" : "PreviewModel",
   "title" : "Preview Model",
   "status" : "draft",
-  "date" : "2026-12-14T16:33:57+00:00",
+  "date" : "2026-12-14T16:41:02+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
