@@ -1,8 +1,9 @@
-# de.medizininformatikinitiative.template.preview#1.3.4: MII KDS IG Template — Preview(en)
+# de.medizininformatikinitiative.template.preview#1.4.0: MII KDS IG Template — Preview(en)
 
 ## Pages
 
 * [Home](en/index.md)
+* [](en/validate.md)
 * [Translation information](en/translationinfo.md)
 * [Artifacts Summary](en/artifacts.md)
 
@@ -11,6 +12,10 @@
 ### Logicals
 
 * [Preview Model](en/StructureDefinition-preview-model.md)
+
+### Resource Profiles
+
+* [Preview Patient](en/StructureDefinition-preview-patient.md)
 
 ### ImplementationGuides
 

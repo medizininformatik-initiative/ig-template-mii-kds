@@ -1,4 +1,4 @@
-# Preview Model - MII KDS IG Template — Preview v1.3.4
+# Preview Model - MII KDS IG Template — Preview v1.4.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://github.com/medizininformatik-initiative/ig-template-mii-kds/StructureDefinition/preview-model | *Version*:1.3.4 |
-| Draft Stand: 2026-11-22 | *Maschinenlesbarer Name*:PreviewModel |
+| *Offizielle URL*:https://github.com/medizininformatik-initiative/ig-template-mii-kds/StructureDefinition/preview-model | *Version*:1.4.0 |
+| Draft Stand: 2026-12-14 | *Maschinenlesbarer Name*:PreviewModel |
 
  
 Minimal logical model that exists only so the template preview IG builds and its artifact layout renders; not an MII artifact. 
@@ -61,11 +61,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-preview-mode
   "resourceType" : "StructureDefinition",
   "id" : "preview-model",
   "url" : "https://github.com/medizininformatik-initiative/ig-template-mii-kds/StructureDefinition/preview-model",
-  "version" : "1.3.4",
+  "version" : "1.4.0",
   "name" : "PreviewModel",
   "title" : "Preview Model",
   "status" : "draft",
-  "date" : "2026-11-22T17:37:29+00:00",
+  "date" : "2026-12-14T12:43:50+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
