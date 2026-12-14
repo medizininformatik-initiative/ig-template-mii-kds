@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.4.1](https://github.com/medizininformatik-initiative/ig-template-mii-kds/compare/v1.4.0...v1.4.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **ci:** suspend the release-demo QA gate while SU-TermServ rejects 'de' ([#41](https://github.com/medizininformatik-initiative/ig-template-mii-kds/issues/41)) ([4f0e4de](https://github.com/medizininformatik-initiative/ig-template-mii-kds/commit/4f0e4ded583dd5bdc57fbc7690909ce4ec32ced1))
+* language redirect pages read data-langs under IG Publisher 3.x ([#46](https://github.com/medizininformatik-initiative/ig-template-mii-kds/issues/46)) ([8b30c53](https://github.com/medizininformatik-initiative/ig-template-mii-kds/commit/8b30c53b8d89e10e7c4766efe7281128e74019d8)), closes [#45](https://github.com/medizininformatik-initiative/ig-template-mii-kds/issues/45)
+
+
+### Toolchain and maintenance
+
+* back-merge main into dev after release 1.4.0 ([ecd799f](https://github.com/medizininformatik-initiative/ig-template-mii-kds/commit/ecd799f0b6979bd38e373e44c6e307671eb0002e))
+* **release:** complete release notes and a PR-title check ([#43](https://github.com/medizininformatik-initiative/ig-template-mii-kds/issues/43)) ([82f89b7](https://github.com/medizininformatik-initiative/ig-template-mii-kds/commit/82f89b7973e4c25502378af91b95db2bf4927cb3))
+
 ## [1.4.0](https://github.com/medizininformatik-initiative/ig-template-mii-kds/compare/v1.3.4...v1.4.0) (2026-11-26)
 
 
