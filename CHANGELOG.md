@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.4.2](https://github.com/medizininformatik-initiative/ig-template-mii-kds/compare/v1.4.1...v1.4.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* base template fhir2.base.template 1.1.1 ([#44](https://github.com/medizininformatik-initiative/ig-template-mii-kds/issues/44)) ([4ddfbeb](https://github.com/medizininformatik-initiative/ig-template-mii-kds/commit/4ddfbebdc329442b21e63590eb1285d418280c5a))
+
+
+### Toolchain and maintenance
+
+* **release:** dev → main (base template 1.1.1) ([c1127a2](https://github.com/medizininformatik-initiative/ig-template-mii-kds/commit/c1127a2054998f39b44c19e9f2fa0fb9d341ee42))
+
 ## [1.4.1](https://github.com/medizininformatik-initiative/ig-template-mii-kds/compare/v1.4.0...v1.4.1) (2026-12-14)
 
 
