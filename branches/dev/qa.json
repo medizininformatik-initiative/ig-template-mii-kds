@@ -6,8 +6,8 @@
   "status" : "draft",
   "package-id" : "de.medizininformatikinitiative.template.preview",
   "ig-ver" : "1.4.2",
-  "date" : "Mon, 14 Dec, 2026 17:25:29 +0000",
-  "dateISO8601" : "2026-12-14T17:25:29+00:00",
+  "date" : "Mon, 14 Dec, 2026 18:18:21 +0000",
+  "dateISO8601" : "2026-12-14T18:18:21+00:00",
   "errs" : 0,
   "warnings" : 13,
   "hints" : 6,
@@ -16,5 +16,5 @@
   "suppressed-warnings" : 0,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 863201840
+  "maxMemory" : 836487584
 }

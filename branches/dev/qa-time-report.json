@@ -1,58 +1,58 @@
 {
-  "date" : "Mon, 14 Dec, 2026 17:25:29 +0000",
+  "date" : "Mon, 14 Dec, 2026 18:18:21 +0000",
   "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
   "files" : [{
     "name" : "/fsh-generated/resources/ImplementationGuide-de.medizininformatikinitiative.template.preview.json",
     "size" : 2716,
     "processes" : [{
       "activity" : "load",
-      "start" : 29,
-      "length" : 11
+      "start" : 30,
+      "length" : 15
+    },
+    {
+      "activity" : "loadDepInfo",
+      "start" : 30,
+      "length" : 1
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 29,
-      "length" : 7
+      "start" : 30,
+      "length" : 10
     },
     {
       "activity" : "generateNarratives",
-      "start" : 29,
-      "length" : 179
+      "start" : 30,
+      "length" : 234
     },
     {
       "activity" : "validate",
       "start" : 32,
-      "length" : 7015
+      "length" : 7308
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 39,
+      "start" : 40,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 39,
-      "length" : 10
+      "start" : 40,
+      "length" : 12
     },
     {
       "activity" : "generate1",
       "start" : 40,
-      "length" : 61
+      "length" : 99
     },
     {
       "activity" : "generate2",
       "start" : 42,
-      "length" : 69
+      "length" : 91
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 50,
+      "start" : 52,
       "length" : 2
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 54,
-      "length" : 1
     }]
   },
   {
@@ -60,58 +60,58 @@
     "size" : 1332,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 29,
-      "length" : 2
+      "start" : 30,
+      "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 29,
+      "start" : 30,
       "length" : 7
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 29,
-      "length" : 4
+      "start" : 30,
+      "length" : 6
     },
     {
       "activity" : "load-configure",
-      "start" : 29,
-      "length" : 1
+      "start" : 30,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 29,
-      "length" : 594
+      "start" : 30,
+      "length" : 492
     },
     {
       "activity" : "validate",
-      "start" : 30,
-      "length" : 1728
+      "start" : 31,
+      "length" : 1408
     },
     {
       "activity" : "translate",
-      "start" : 39,
-      "length" : 1
+      "start" : 40,
+      "length" : 2
     },
     {
       "activity" : "generate1",
       "start" : 40,
-      "length" : 19
+      "length" : 25
     },
     {
       "activity" : "generate2",
       "start" : 42,
-      "length" : 640
+      "length" : 839
     },
     {
       "activity" : "generate2",
       "start" : 44,
-      "length" : 764
+      "length" : 1204
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 50,
-      "length" : 1
+      "start" : 52,
+      "length" : 2
     }]
   },
   {
@@ -119,68 +119,68 @@
     "size" : 777,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 29,
+      "start" : 30,
       "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 29,
-      "length" : 2
+      "start" : 30,
+      "length" : 3
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 29,
-      "length" : 49
+      "start" : 30,
+      "length" : 69
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 29,
+      "start" : 30,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 30,
-      "length" : 30
+      "start" : 31,
+      "length" : 51
     },
     {
       "activity" : "validate",
       "start" : 32,
-      "length" : 331
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 39,
-      "length" : 1
+      "length" : 421
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 39,
+      "start" : 40,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 39,
+      "start" : 40,
       "length" : 1
     },
     {
       "activity" : "generate1",
       "start" : 40,
-      "length" : 93
+      "length" : 115
     },
     {
       "activity" : "generate2",
       "start" : 43,
-      "length" : 832
+      "length" : 1103
     },
     {
       "activity" : "generate2",
-      "start" : 44,
-      "length" : 224
+      "start" : 46,
+      "length" : 309
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 50,
-      "length" : 8
+      "start" : 52,
+      "length" : 9
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 56,
+      "length" : 1
     }]
   },
   {
@@ -194,11 +194,21 @@
   },
   {
     "name" : "/fsh-generated/includes/fsh-link-references.md",
-    "size" : 113
+    "size" : 113,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 44,
+      "length" : 1
+    }]
   },
   {
     "name" : "/input/data/repo.json",
-    "size" : 103
+    "size" : 103,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 44,
+      "length" : 1
+    }]
   },
   {
     "name" : "/input/pagecontent/translationinfo.md",
@@ -206,7 +216,7 @@
     "processes" : [{
       "activity" : "generate2",
       "start" : 44,
-      "length" : 4
+      "length" : 3
     }]
   },
   {
@@ -215,17 +225,12 @@
     "processes" : [{
       "activity" : "generate2",
       "start" : 44,
-      "length" : 2
+      "length" : 4
     }]
   },
   {
     "name" : "/temp/pages/_includes/artifacts.xml",
-    "size" : 216,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 44,
-      "length" : 1
-    }]
+    "size" : 216
   },
   {
     "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
@@ -233,7 +238,7 @@
     "processes" : [{
       "activity" : "generate2",
       "start" : 44,
-      "length" : 1
+      "length" : 2
     }]
   }]
 }
