@@ -73,8 +73,10 @@ language-aware base both MII reference repos use. The rules:
   > That makes them invisible drift: a base change to any of them is silently
   > discarded. The favicon is intentional and permanent (it is branding);
   > `lang-redirects.js` carries the fix for a defect in the pinned base's
-  > landing-page redirect and has a deletion condition attached — the reason is
-  > written out in the file itself, the follow-up in
+  > landing-page redirect, reads the languages from both IG Publisher 3.x
+  > (`<body data-langs>`) and 2.x (inline `langs` global,
+  > [#45](../../../issues/45)), and has a deletion condition attached — the
+  > reason is written out in the file itself, the follow-up in
   > [issue #122](../../../issues/122). `searchform.html` and
   > `layout-profile-history.html` are 0.1.0 copies fixing HTML that IG
   > Publisher 3.0+ reports (an unclosed `<img>` and seven stray `</div>`; a
