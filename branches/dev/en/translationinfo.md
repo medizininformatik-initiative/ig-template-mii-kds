@@ -1,4 +1,4 @@
-# Translation information - MII KDS IG Template — Preview v1.4.1
+# Translation information - MII KDS IG Template — Preview v1.4.2
 
 ## Translation information
 

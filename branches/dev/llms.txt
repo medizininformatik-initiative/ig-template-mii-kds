@@ -1,11 +1,11 @@
-# de.medizininformatikinitiative.template.preview#1.4.1: MII KDS IG Template — Preview(en)
+# de.medizininformatikinitiative.template.preview#1.4.2: MII KDS IG Template — Preview(en)
 
 ## Pages
 
 * [Home](en/index.md)
-* [](en/validate.md)
 * [Translation information](en/translationinfo.md)
 * [Artifacts Summary](en/artifacts.md)
+* [](en/validate.md)
 
 ## Resources
 

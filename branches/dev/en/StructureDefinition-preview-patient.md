@@ -1,4 +1,4 @@
-# Preview Patient - MII KDS IG Template — Preview v1.4.1
+# Preview Patient - MII KDS IG Template — Preview v1.4.2
 
 ## Resource Profile: Preview Patient 
 
@@ -25,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-preview-patient.c
   "resourceType" : "StructureDefinition",
   "id" : "preview-patient",
   "url" : "https://github.com/medizininformatik-initiative/ig-template-mii-kds/StructureDefinition/preview-patient",
-  "version" : "1.4.1",
+  "version" : "1.4.2",
   "name" : "PreviewPatient",
   "title" : "Preview Patient",
   "status" : "draft",
-  "date" : "2026-12-14T16:50:42+00:00",
+  "date" : "2026-12-14T17:25:29+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

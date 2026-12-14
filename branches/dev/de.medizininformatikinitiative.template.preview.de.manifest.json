@@ -1,7 +1,7 @@
 {
-  "version" : "1.4.1",
+  "version" : "1.4.2",
   "fhirVersion" : ["4.0.1"],
-  "date" : "20261214165042",
+  "date" : "20261214172529",
   "name" : "de.medizininformatikinitiative.template.preview",
   "jurisdiction" : "urn:iso:std:iso:3166#DE"
 }

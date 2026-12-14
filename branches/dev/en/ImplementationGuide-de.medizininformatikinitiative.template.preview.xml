@@ -8,11 +8,11 @@
 </div></div>
   </text>
   <url value="https://github.com/medizininformatik-initiative/ig-template-mii-kds/ImplementationGuide/de.medizininformatikinitiative.template.preview"/>
-  <version value="1.4.1"/>
+  <version value="1.4.2"/>
   <name value="MIIKDSTemplatePreview"/>
   <title value="MII KDS IG Template — Preview"/>
   <status value="draft"/>
-  <date value="2026-12-14T16:50:42+00:00"/>
+  <date value="2026-12-14T17:25:29+00:00"/>
   <publisher value="NUM-DIZ"/>
   <contact>
     <name value="NUM-DIZ"/>
