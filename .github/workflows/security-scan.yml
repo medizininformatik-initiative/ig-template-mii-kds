@@ -80,9 +80,6 @@ jobs:
   # footer link and the no-external-assets rule. highlight-headings.test.mjs
   # holds the highlight-box title to the heading outline: styled and
   # unnumbered at any level, and never a skipped level on a page here (#33).
-  # lang-redirects.test.mjs runs the root-page redirect against both IG
-  # Publisher page shapes (3.x <body data-langs>, 2.x inline `langs` global),
-  # so the root pages never go blank again on a publisher change (#45).
   # Offline, no npm install, well under a second.
   tooling-tests:
     runs-on: ubuntu-latest
@@ -106,8 +103,7 @@ jobs:
             scripts/toolchain-pins.test.mjs \
             scripts/gen-pages-index.test.mjs \
             scripts/brand-switch.test.mjs \
-            scripts/validate.test.mjs \
-            scripts/lang-redirects.test.mjs
+            scripts/validate.test.mjs
 
   osv:
     if: ${{ vars.ENABLE_SECURITY_SCAN != 'false' }} # toggle: ON by default

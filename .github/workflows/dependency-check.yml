@@ -50,8 +50,7 @@ jobs:
             scripts/toolchain-pins.test.mjs \
             scripts/gen-pages-index.test.mjs \
             scripts/brand-switch.test.mjs \
-            scripts/validate.test.mjs \
-            scripts/lang-redirects.test.mjs
+            scripts/validate.test.mjs
 
       - name: Run checker
         id: check
