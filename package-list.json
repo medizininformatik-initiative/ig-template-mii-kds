@@ -5,7 +5,7 @@
   "introduction": "IG-Publisher template carrying the Medizininformatik-Initiative corporate design, derived from fhir2.base.template (pinned to the fixed release 1.1.1)",
   "list": [
     {
-      "version": "1.4.1",
+      "version": "1.4.2",
       "desc": "Source at https://github.com/medizininformatik-initiative/ig-template-mii-kds",
       "path": "https://github.com/medizininformatik-initiative/ig-template-mii-kds",
       "status": "ci-build",
