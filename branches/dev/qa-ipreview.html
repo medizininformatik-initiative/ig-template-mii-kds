@@ -1,10 +1,11 @@
-<html>
+<html lang="en">
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
     <title>IP Review</title>
     <link rel="stylesheet" href="fhir.css"/>
   </head>
   <body>
+    <h1>IP Review</h1>
     <h2>Unattributed Code Systems</h2>
     <ul>
       <li>
@@ -26,7 +27,11 @@
 
           IG &copy; 2027+ NUM-DIZ.  
           Package de.medizininformatikinitiative.template.preview#1.4.1 based on FHIR 4.0.1.
-          Generated 2026-12-14
+          Generated 
+  
+    2026-12-14
+  
+
           
           
             
@@ -54,7 +59,11 @@
 
           IG &copy; 2027+ NUM-DIZ.  
           Package de.medizininformatikinitiative.template.preview#1.4.1 basiert auf FHIR 4.0.1.
-          Erstellt 2026-12-14
+          Erstellt 
+  
+    2026-12-14
+  
+
           
           
             
@@ -77,10 +86,26 @@
       </li>
       <li>
 
-          hl7.fhir.us.hai: Healthcare Associated Infection Implementation Guide  &reg;&copy; HL7 |
+            &reg;&copy; HL7 |
              
-                CC0
+                Creative Commons 0
          (        <a href="searchform.html">src</a>
+)
+      </li>
+      <li>
+
+          MII KDS IG Template — Preview  &reg;&copy; HL7 |
+             
+                Creative Commons 0
+         (        <a href="en/searchform.html">src</a>
+)
+      </li>
+      <li>
+
+          MII-KDS-IG-Vorlage — Vorschau  &reg;&copy; HL7 |
+             
+                Creative Commons 0
+         (        <a href="de/searchform.html">src</a>
 )
       </li>
       <li>
@@ -143,22 +168,25 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
 .  
           Package de.medizininformatikinitiative.template.preview#1.4.1 basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Erstellt           <span title="Mon, Dec 14, 2026 13:21+0000">2026-12-14</span>
+          Erstellt 
+            <span title="2026-12-14 16:50:00 +0000">
+    2026-12-14
+  </span>
+
 
                     <br/>
 
                     <span style="color: var(--footer-highlight-text-color)">
 
-                        <!-- Branding override for the fhir2.base.template footer fragment.
+            <!-- Branding override for the fhir2.base.template footer fragment.
      Unlike header/css, the base footer fragment is NOT an empty placeholder: it
      renders "Links: Table of Contents | QA Report [| feedback dashboards]".
      The base uses site.data.stringsBase[include.lang][...] for the labels. The
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -180,7 +208,9 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
@@ -191,7 +221,7 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/" target="_blank">medizininformatik-initiative.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/impressum" target="_blank">Impressum</a>
                  <br/>
-                             <!-- HL7 trademark attribution (required wherever the FHIR flame
+                 <!-- HL7 trademark attribution (required wherever the FHIR flame
                       renders - the header shows it on every page; see HL7's
                       trademark guidelines; permission request tracked in issue #109). The sentence is
                       HL7's prescribed formula and stays in English on every
@@ -220,9 +250,8 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -244,7 +273,9 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
 
@@ -291,9 +322,8 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -315,7 +345,9 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
 
@@ -362,9 +394,8 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -386,7 +417,9 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
 
@@ -425,7 +458,7 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/tree/main/input/translations/de/pagecontent">github.com</a>
         </td>
         <td>
-          <a name="l352">​</a>
+          <a name="l357">​</a>
           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/tree/main/input/translations/de/pagecontent">
 <code class="language-plaintext highlighter-rouge">input/translations/de/pagecontent/</code>          </a>
  — eine Datei je Quellseite, gleicher Dateiname
@@ -439,7 +472,7 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/input/translations/de/includes/menu.xml">github.com</a>
         </td>
         <td>
-          <a name="l364">​</a>
+          <a name="l369">​</a>
           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/input/translations/de/includes/menu.xml">
 <code class="language-plaintext highlighter-rouge">input/translations/de/includes/menu.xml</code>          </a>
         </td>
@@ -449,15 +482,14 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
           <a href="de/translationinfo.html">web</a>
         </td>
         <td>
-          <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsBase-de.po">github.com</a>
+          <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsBase-de.po">github.com</a>
         </td>
         <td>
-          <a name="l375">​</a>
-          <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsBase-de.po">
-<code class="language-plaintext highlighter-rouge">translations/stringsBase-de.po</code>          </a>
- und           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsArtifacts-de.po">
+          <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsBase-de.po">
+<code class="language-plaintext highlighter-rouge">stringsBase-de.po</code>          </a>
+ und           <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsArtifacts-de.po">
 <code class="language-plaintext highlighter-rouge">stringsArtifacts-de.po</code>          </a>
- — die deutschen Kataloge der Basisvorlage, hier mitgeliefert, weil die gepinnte Basis-Version keine enthält
+ — die deutschen Kataloge der Basisvorlage           <code class="language-plaintext highlighter-rouge">fhir2.base.template</code>
         </td>
       </tr>
       <tr>
@@ -465,15 +497,14 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
           <a href="de/translationinfo.html">web</a>
         </td>
         <td>
-          <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsArtifacts-de.po">github.com</a>
+          <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsArtifacts-de.po">github.com</a>
         </td>
         <td>
-          <a name="l375">​</a>
-          <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsBase-de.po">
-<code class="language-plaintext highlighter-rouge">translations/stringsBase-de.po</code>          </a>
- und           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsArtifacts-de.po">
+          <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsBase-de.po">
+<code class="language-plaintext highlighter-rouge">stringsBase-de.po</code>          </a>
+ und           <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsArtifacts-de.po">
 <code class="language-plaintext highlighter-rouge">stringsArtifacts-de.po</code>          </a>
- — die deutschen Kataloge der Basisvorlage, hier mitgeliefert, weil die gepinnte Basis-Version keine enthält
+ — die deutschen Kataloge der Basisvorlage           <code class="language-plaintext highlighter-rouge">fhir2.base.template</code>
         </td>
       </tr>
       <tr>
@@ -484,7 +515,7 @@ MII KDS IG Template — Preview - Local Development build (v1.4.1) built by the 
           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/docs/recipes/add-translation.md">github.com</a>
         </td>
         <td>
-          <a name="l397">​</a>
+          <a name="l404">​</a>
 Bitte im HL7-FHIR-Zulip, Stream           <code class="language-plaintext highlighter-rouge">german/mi-initiative</code>
 
 (          <a href="https://chat.fhir.org">https://chat.fhir.org</a>
@@ -616,22 +647,25 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
 .  
           Package de.medizininformatikinitiative.template.preview#1.4.1 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Generated           <span title="Mon, Dec 14, 2026 13:21+0000">2026-12-14</span>
+          Generated 
+            <span title="2026-12-14 16:50:00 +0000">
+    2026-12-14
+  </span>
+
 
                     <br/>
 
                     <span style="color: var(--footer-highlight-text-color)">
 
-                        <!-- Branding override for the fhir2.base.template footer fragment.
+            <!-- Branding override for the fhir2.base.template footer fragment.
      Unlike header/css, the base footer fragment is NOT an empty placeholder: it
      renders "Links: Table of Contents | QA Report [| feedback dashboards]".
      The base uses site.data.stringsBase[include.lang][...] for the labels. The
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -653,7 +687,9 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
@@ -664,7 +700,7 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/" target="_blank">medizininformatik-initiative.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/en/legal-notice" target="_blank">Legal notice</a>
                  <br/>
-                             <!-- HL7 trademark attribution (required wherever the FHIR flame
+                 <!-- HL7 trademark attribution (required wherever the FHIR flame
                       renders - the header shows it on every page; see HL7's
                       trademark guidelines; permission request tracked in issue #109). The sentence is
                       HL7's prescribed formula and stays in English on every
@@ -693,9 +729,8 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -717,7 +752,9 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
 
@@ -764,9 +801,8 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -788,7 +824,9 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
 
@@ -835,9 +873,8 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -859,7 +896,9 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
 
@@ -898,7 +937,7 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/tree/main/input/translations/de/pagecontent">github.com</a>
         </td>
         <td>
-          <a name="l343">​</a>
+          <a name="l348">​</a>
           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/tree/main/input/translations/de/pagecontent">
 <code class="language-plaintext highlighter-rouge">input/translations/de/pagecontent/</code>          </a>
  — one file per source page, same file name
@@ -912,7 +951,7 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/input/translations/de/includes/menu.xml">github.com</a>
         </td>
         <td>
-          <a name="l355">​</a>
+          <a name="l360">​</a>
           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/input/translations/de/includes/menu.xml">
 <code class="language-plaintext highlighter-rouge">input/translations/de/includes/menu.xml</code>          </a>
         </td>
@@ -922,15 +961,14 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
           <a href="en/translationinfo.html">web</a>
         </td>
         <td>
-          <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsBase-de.po">github.com</a>
+          <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsBase-de.po">github.com</a>
         </td>
         <td>
-          <a name="l366">​</a>
-          <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsBase-de.po">
-<code class="language-plaintext highlighter-rouge">translations/stringsBase-de.po</code>          </a>
- and           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsArtifacts-de.po">
+          <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsBase-de.po">
+<code class="language-plaintext highlighter-rouge">stringsBase-de.po</code>          </a>
+ and           <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsArtifacts-de.po">
 <code class="language-plaintext highlighter-rouge">stringsArtifacts-de.po</code>          </a>
- — the base template's German catalogs, vendored here because the pinned base release ships none
+ — the German catalogs of the base template           <code class="language-plaintext highlighter-rouge">fhir2.base.template</code>
         </td>
       </tr>
       <tr>
@@ -938,15 +976,14 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
           <a href="en/translationinfo.html">web</a>
         </td>
         <td>
-          <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsArtifacts-de.po">github.com</a>
+          <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsArtifacts-de.po">github.com</a>
         </td>
         <td>
-          <a name="l366">​</a>
-          <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsBase-de.po">
-<code class="language-plaintext highlighter-rouge">translations/stringsBase-de.po</code>          </a>
- and           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsArtifacts-de.po">
+          <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsBase-de.po">
+<code class="language-plaintext highlighter-rouge">stringsBase-de.po</code>          </a>
+ and           <a href="https://github.com/HL7/ig-template-base2/blob/main/translations/stringsArtifacts-de.po">
 <code class="language-plaintext highlighter-rouge">stringsArtifacts-de.po</code>          </a>
- — the base template's German catalogs, vendored here because the pinned base release ships none
+ — the German catalogs of the base template           <code class="language-plaintext highlighter-rouge">fhir2.base.template</code>
         </td>
       </tr>
       <tr>
@@ -957,7 +994,7 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
           <a href="https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/docs/recipes/add-translation.md">github.com</a>
         </td>
         <td>
-          <a name="l388">​</a>
+          <a name="l395">​</a>
 Write to the HL7 FHIR Zulip, stream           <code class="language-plaintext highlighter-rouge">german/mi-initiative</code>
 
 (          <a href="https://chat.fhir.org">https://chat.fhir.org</a>

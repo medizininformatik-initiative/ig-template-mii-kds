@@ -3,9 +3,9 @@
 ## Pages
 
 * [Home](en/index.md)
+* [](en/validate.md)
 * [Translation information](en/translationinfo.md)
 * [Artifacts Summary](en/artifacts.md)
-* [](en/validate.md)
 
 ## Resources
 

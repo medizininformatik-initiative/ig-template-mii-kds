@@ -1,8 +1,5 @@
 # Hinweise zur Übersetzung - MII KDS IG Template — Preview v1.4.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Hinweise zur Übersetzung**
-
 ## Hinweise zur Übersetzung
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -15,7 +12,7 @@ Die deutsche Fassung ist im Repository von Hand geschrieben, es handelt sich nic
 | :--- | :--- |
 | Narrative Seiten | [`input/translations/de/pagecontent/`](https://github.com/medizininformatik-initiative/ig-template-mii-kds/tree/main/input/translations/de/pagecontent)— eine Datei je Quellseite, gleicher Dateiname |
 | Navigationsmenü | [`input/translations/de/includes/menu.xml`](https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/input/translations/de/includes/menu.xml) |
-| UI-Texte der Vorlage (Fußzeile, Tabellenköpfe, Schaltflächen) | [`translations/stringsBase-de.po`](https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsBase-de.po)und[`stringsArtifacts-de.po`](https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsArtifacts-de.po)— die deutschen Kataloge der Basisvorlage, hier mitgeliefert, weil die gepinnte Basis-Version keine enthält |
+| UI-Texte der Vorlage (Fußzeile, Tabellenköpfe, Schaltflächen) | [`stringsBase-de.po`](https://github.com/HL7/ig-template-base2/blob/main/translations/stringsBase-de.po)und[`stringsArtifacts-de.po`](https://github.com/HL7/ig-template-base2/blob/main/translations/stringsArtifacts-de.po)— die deutschen Kataloge der Basisvorlage`fhir2.base.template` |
 
 Eine Seite ohne deutsche Entsprechung wird unter `/de/` auf Englisch dargestellt, mit einem entsprechenden Hinweis am Seitenanfang.
 

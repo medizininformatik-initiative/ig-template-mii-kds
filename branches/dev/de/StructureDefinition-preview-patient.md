@@ -1,22 +1,10 @@
 # Preview Patient - MII KDS IG Template — Preview v1.4.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Preview Patient**
-
 ## Ressourcenprofil: Preview Patient 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://github.com/medizininformatik-initiative/ig-template-mii-kds/StructureDefinition/preview-patient | *Version*:1.4.1 |
-| Draft Stand: 2026-12-14 | *Maschinenlesbarer Name*:PreviewPatient |
-
- 
-Minimal profile that exists only so the template preview renders a profile page and the instance-validation page's picker has an entry; not an MII artifact. 
 
 **Usages:**
 
-* This Profile is not used by any profiles in this Specification
+* This Profil is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.template.preview|current/StructureDefinition/StructureDefinition-preview-patient.json)
 
@@ -42,10 +30,6 @@ Diese Struktur ist abgeleitet von [Patient](http://hl7.org/fhir/R4/patient.html)
 
 Diese Struktur ist abgeleitet von [Patient](http://hl7.org/fhir/R4/patient.html) 
 
-** Summary **
-
-Mandatory: 1 element
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -64,10 +48,6 @@ Diese Struktur ist abgeleitet von [Patient](http://hl7.org/fhir/R4/patient.html)
 
 Diese Struktur ist abgeleitet von [Patient](http://hl7.org/fhir/R4/patient.html) 
 
-** Summary **
-
-Mandatory: 1 element
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-preview-patient.csv), [Excel](../StructureDefinition-preview-patient.xlsx), [Schematron](../StructureDefinition-preview-patient.sch) 
@@ -85,7 +65,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-preview-pati
   "name" : "PreviewPatient",
   "title" : "Preview Patient",
   "status" : "draft",
-  "date" : "2026-12-14T13:21:12+00:00",
+  "date" : "2026-12-14T16:50:42+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

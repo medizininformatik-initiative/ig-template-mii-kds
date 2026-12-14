@@ -1,18 +1,6 @@
 # Preview Model - MII KDS IG Template — Preview v1.4.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Preview Model**
-
 ## Logical Model: Preview Model 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://github.com/medizininformatik-initiative/ig-template-mii-kds/StructureDefinition/preview-model | *Version*:1.4.1 |
-| Draft as of 2026-12-14 | *Computable Name*:PreviewModel |
-
- 
-Minimal logical model that exists only so the template preview IG builds and its artifact layout renders; not an MII artifact. 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -41,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-preview-model.csv
   "name" : "PreviewModel",
   "title" : "Preview Model",
   "status" : "draft",
-  "date" : "2026-12-14T13:21:12+00:00",
+  "date" : "2026-12-14T16:50:42+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

@@ -1,8 +1,5 @@
 # Translation information - MII KDS IG Template — Preview v1.4.1
 
-* [**Table of Contents**](toc.md)
-* **Translation information**
-
 ## Translation information
 
 This guide is authored in **English**, the IG's default language, and rendered additionally in **German** under `/de/`. Switch languages with the selector in the navigation bar.
@@ -13,7 +10,7 @@ The German rendering is written by hand in this repository — it is not a machi
 | :--- | :--- |
 | Narrative pages | [`input/translations/de/pagecontent/`](https://github.com/medizininformatik-initiative/ig-template-mii-kds/tree/main/input/translations/de/pagecontent)— one file per source page, same file name |
 | Navigation menu | [`input/translations/de/includes/menu.xml`](https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/input/translations/de/includes/menu.xml) |
-| The template's own UI strings (footer, table headers, buttons) | [`translations/stringsBase-de.po`](https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsBase-de.po)and[`stringsArtifacts-de.po`](https://github.com/medizininformatik-initiative/ig-template-mii-kds/blob/main/translations/stringsArtifacts-de.po)— the base template's German catalogs, vendored here because the pinned base release ships none |
+| The template's own UI strings (footer, table headers, buttons) | [`stringsBase-de.po`](https://github.com/HL7/ig-template-base2/blob/main/translations/stringsBase-de.po)and[`stringsArtifacts-de.po`](https://github.com/HL7/ig-template-base2/blob/main/translations/stringsArtifacts-de.po)— the German catalogs of the base template`fhir2.base.template` |
 
 A page that has no German counterpart is rendered in English on `/de/`, with a notice at the top of the page saying so.
 
