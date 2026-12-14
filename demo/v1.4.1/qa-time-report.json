@@ -1,0 +1,223 @@
+{
+  "date" : "Mon, 14 Dec, 2026 13:15:36 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-de.medizininformatikinitiative.template.preview.json",
+    "size" : 2716,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 30,
+      "length" : 11
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 31,
+      "length" : 10
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 71
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 4149
+    },
+    {
+      "activity" : "translate",
+      "start" : 37,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 37,
+      "length" : 91
+    },
+    {
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 181
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 48,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 52,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-preview-model.json",
+    "size" : 1332,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 30,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 30,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 30,
+      "length" : 4
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 278
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 1224
+    },
+    {
+      "activity" : "generate1",
+      "start" : 37,
+      "length" : 33
+    },
+    {
+      "activity" : "generate2",
+      "start" : 39,
+      "length" : 711
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 1045
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 48,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-preview-patient.json",
+    "size" : 777,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 30,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 30,
+      "length" : 28
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 31,
+      "length" : 18
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 544
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 37,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 37,
+      "length" : 180
+    },
+    {
+      "activity" : "generate2",
+      "start" : 40,
+      "length" : 630
+    },
+    {
+      "activity" : "generate2",
+      "start" : 42,
+      "length" : 215
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 48,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 52,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/includes/menu.xml",
+    "size" : 602,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 113
+  },
+  {
+    "name" : "/input/data/repo.json",
+    "size" : 103
+  },
+  {
+    "name" : "/input/pagecontent/translationinfo.md",
+    "size" : 3041,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 2279
+  },
+  {
+    "name" : "/template/config",
+    "size" : 0
+  },
+  {
+    "name" : "/template/config/_config.yml",
+    "size" : 140
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 2748,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 1
+    }]
+  }]
+}
